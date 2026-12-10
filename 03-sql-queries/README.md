@@ -1,5 +1,3 @@
 # SQL Queries
 
-## Exercises
-
-## Solutions
+Exercises and solutions.
