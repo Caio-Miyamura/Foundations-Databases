@@ -1,5 +1,3 @@
 # Query Processing and Optimization
 
-## Exercises
-
-## Solutions
+Exercises and solutions.
