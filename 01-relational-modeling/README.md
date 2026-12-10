@@ -1,5 +1,3 @@
 # Relational Modeling
 
-## Exercises
-
-## Solutions
+Exercises and solutions.
