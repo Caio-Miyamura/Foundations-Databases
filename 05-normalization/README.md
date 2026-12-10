@@ -1,5 +1,3 @@
 # Normalization
 
-## Exercises
-
-## Solutions
+Exercises and solutions.
