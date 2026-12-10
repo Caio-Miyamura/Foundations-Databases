@@ -1,5 +1,3 @@
 # Storage and Indexing
 
-## Exercises
-
-## Solutions
+Exercises and solutions.
