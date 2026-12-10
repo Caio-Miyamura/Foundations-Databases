@@ -1,5 +1,3 @@
 # Transactions and Concurrency
 
-## Exercises
-
-## Solutions
+Exercises and solutions.
