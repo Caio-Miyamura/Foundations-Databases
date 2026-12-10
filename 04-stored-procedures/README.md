@@ -1,5 +1,3 @@
 # Stored Procedures
 
-## Exercises
-
-## Solutions
+Exercises and solutions.
